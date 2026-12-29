@@ -78,7 +78,7 @@ local function RegisterDecursive_Once() -- {{{
     --@end-debug@]==]
 
     D.name = "Decursive";
-    D.version = "2.9.0-RC5";
+    D.version = "2.9.0-RC5-mod.1";
     D.author = "John Wellesz";
 
     D.DcrFullyInitialized = false;
@@ -931,7 +931,7 @@ local function InitVariables_Once() -- {{{
 
     D.Revision = "5cc96ff"; -- not used here but some other add-on may request it from outside
     D.date = "2026-11-22T23:47:31Z";
-    D.version = "2.9.0-RC5";
+    D.version = "2.9.0-RC5-mod.1";
 
     if D.date ~= "@project".."-date-iso@" then
         -- 1795391251 doesn't work

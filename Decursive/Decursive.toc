@@ -21,7 +21,8 @@
 ## SavedVariables: DecursiveDB
 
 ## X-Octo-Revision: 70334.1
-## Version: 2.9.0-RC5
+## Version: 2.9.0-RC5-mod.1
+## X-Website: https://github.com/daev-code/Decursive-Forever
 ## Author: John Wellesz
 
 ## X-License: GNU GPL V3
@@ -37,10 +38,8 @@
 
 ## X-ReleaseDate: "2026-11-22T23:47:31Z"
 ## X-Category: Combat
-## X-Website: http://www.2072productions.com/to/decursive.php
 ## X-Credits: Sylvin (Full french translation), Peter Sun, Ananhaid (ZhTW and zhCN translation), Fenlis, Chkid (koKR translation), Hemathio, Swix, Athariel, StingerSoft (Russian Translation), Freydis88, Floyddotnet, Vilogity, Dessa, Farook (German translation)
 
-## X-Curse-Project-ID: 2154
 ## X-AceForum: 4195
 
 ## X-eMail: Decursive@2072productions.com
