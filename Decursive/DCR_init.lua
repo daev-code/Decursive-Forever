@@ -1021,7 +1021,7 @@ function D:VersionWarnings(forceDisplay) -- {{{
             if time() > D.VersionTimeStamp + VersionLifeTime then
                 DC.DevVersionExpired = true;
                 -- Display the expiration notice only once evry 48 hours
-                if time() - self.db.global.LastExpirationAlert > 48 * 3600 or forceDisplay then
+                if forceDisplay then -- local change: no popup every two days, this build is the current one for this client
                     T._ShowNotice ("|cff00ff00Decursive version: 2.9.0-RC5|r\n\n" .. "|cFFFFAA66" .. L["DEV_VERSION_EXPIRED"] .. "|r");
 
                     self.db.global.LastExpirationAlert = time();
