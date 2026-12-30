@@ -11,7 +11,8 @@ Shows who needs dispelling and dispels with a click. For the WoW Forever client 
 | Authors | John Wellesz (Archarodim), Forever changes published by praxis. The original is https://github.com/2072/Decursive |
 | Licence | GPL-3.0, see `Decursive/LICENSE.txt` |
 
-This isn't the authors' version. Please report problems with it here, not to them.
+This isn't the authors' version but, at least for now, a quick fix of it. The authors aren't responsible for our
+changes. To contribute, please go to the original: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What we changed
 
