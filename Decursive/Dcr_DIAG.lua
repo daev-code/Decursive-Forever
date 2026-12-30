@@ -118,7 +118,7 @@ local DebugTextTable    = T._DebugTextTable;
 local Reported          = {};
 
 local UNPACKAGED = "@pro" .. "ject-version@";
-local VERSION = "2.9.0-RC5";
+local VERSION = "2.9.0-RC5-mod.2";
 
 if not T._LoadedFiles then
     T._LoadedFiles = {};

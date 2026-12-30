@@ -27,4 +27,4 @@ Download the repo and copy the `Decursive` folder inside it to `Interface\AddOns
 
 ## More
 
-The original readme is in [Decursive/README.md](Decursive/README.md).
+The original readme is in [Decursive/Readme.md](Decursive/Readme.md).

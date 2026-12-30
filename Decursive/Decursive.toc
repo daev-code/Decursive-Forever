@@ -21,7 +21,7 @@
 ## SavedVariables: DecursiveDB
 
 ## X-Octo-Revision: 70334.1
-## Version: 2.9.0-RC5-mod.1
+## Version: 2.9.0-RC5-mod.2
 ## X-Website: https://github.com/daev-code/Decursive-Forever
 ## Author: John Wellesz
 
