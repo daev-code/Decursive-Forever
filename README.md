@@ -6,7 +6,7 @@ Shows who needs dispelling and dispels with a click. For the WoW Forever client 
 
 | | |
 |---|---|
-| Copy of | https://octowow.st/git/praxis/Decursive |
+| Based on | https://octowow.st/git/praxis/Decursive |
 | Started from | commit [`b2cbfab5a2`](https://octowow.st/git/praxis/Decursive/commit/b2cbfab5a2ea7c57032ce9261cc5ff3a7fe4a3ab), version 2.9.0-RC5 |
 | Authors | John Wellesz (Archarodim), Forever changes published by praxis. The original is https://github.com/2072/Decursive |
 | Licence | GPL-3.0, see `Decursive/LICENSE.txt` |
